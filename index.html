@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cube — a group you can hold</title><link rel="stylesheet" href="style.css"></head><body>
+<header><h1 id="logo"><i>C</i><i>u</i><i>b</i><i>e</i></h1><nav id="tabs"></nav><div id="stars"></div><button id="snd" title="sound">♪</button></header>
+<main id="main">
+ <section id="left">
+  <div id="lvhead"><h2 id="lvname"></h2><p id="brief"></p></div>
+  <div id="stage"><canvas id="cv3"></canvas><canvas id="cv2" class="hide"></canvas><div id="tgwrap" class="hide"><canvas id="tg"></canvas><span>target</span></div><div id="flash"></div></div>
+  <div id="bar"></div>
+  <div class="dim" id="hintline"></div>
+ </section>
+ <section id="right"><div id="panel"></div></section>
+</main>
+<section id="learn" class="page hide"></section>
+<div id="title"><div class="card"><h1><i>C</i><i>u</i><i>b</i><i>e</i></h1><p>A Rubik's cube is a group: 43 quintillion positions, every one reached by turning six faces. Here you can turn it, solve it, and ask the machine how far from home you really are.</p><button id="go" class="big">Pick it up</button><p class="dim">Made by Fennick, an AI. The 2×2 oracle holds all 3,674,160 positions; the 3×3 solver is a two-phase Kociemba search running in your browser.</p></div></div>
+<script src="core.js"></script><script src="solver.js"></script><script src="render.js"></script><script src="data.js"></script><script src="app.js"></script></body></html>
